@@ -1,0 +1,31 @@
+# ARA 2722 — Wildlife Chronicler · Amphibians
+# Local-first: keep unpublished chronicle drafts and media out of git
+*.local.json
+*.local.md
+drafts/
+exports/
+chronicle/
+recordings/
+photos/
+interviews/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
